@@ -1,26 +1,47 @@
-# 你好，我是 KEMA 👋
+# KEMA / Ziqi Wei
 
-湖南农业大学湘江卓越工程师学院的学生，在 AI、产品和视觉的交叉口做东西。
+**AI · Product · Creative Technology**
 
-我相信好的产品不只是能用，还要让人愿意看、愿意留下来。所以我一边做产品和 AI 相关的实习与项目，一边用摄影和设计训练自己的眼睛——观察人怎么生活，再把观察变成可以触摸的东西。
+我在 AI、产品设计与视觉研究之间做东西。通过工具、交互实验和摄影，把观察转化为可以使用、体验和讨论的作品。
 
-## 我在做什么
+I build tools and experimental interfaces at the intersection of AI, product design and visual storytelling.
 
-- **AI 与产品**：做过产品/UX 与产品实习，现在在做 AI 美学评测相关工作，关心生成式 AI 的审美判断与产品落地。
-- **视觉与设计**：持续拆解自己喜欢的界面与平面设计，沉淀成个人的设计规范和案例库。
-- **摄影**：用相机记录校园和城市，作品集在这里 👉 [Photography Portfolio](https://kemakiko9566-design.github.io/photography-portfolio/)
+[**Project Index**](PROJECTS.md) · [Visual Laboratory](https://kemakiko9566-design.github.io/elsewhere/) · [Photography](https://kemakiko9566-design.github.io/photography-portfolio/)
 
-## 一些作品
+---
 
-- **[elsewhere](https://kemakiko9566-design.github.io/elsewhere/)** — 我的视觉风格图谱：拆解黑客松与开发者社区的宣传设计，看它们为什么好看、又怎么迁移。
-- **[cutledger](https://github.com/kemakiko9566-design/cutledger)** — 《603视界 · 人物观察》，从课堂走向产业的观察记录。
-- **[卓工返校分享](https://kemakiko9566-design.github.io/zhuogong-campus-talk/)** — 回到母校给学弟学妹的分享页，讲两年里我们这群人各自走到了哪里。
+## Selected Work
 
-## 关于我
+<table>
+<tr>
+<td width="50%">
+<a href="https://github.com/kemakiko9566-design/IsoUI"><img src="https://raw.githubusercontent.com/kemakiko9566-design/IsoUI/main/docs/evidence/generator/tool-desktop.jpg" width="420" alt="IsoUI 参考图与组件生成界面"></a>
+<br><strong><a href="https://github.com/kemakiko9566-design/IsoUI">IsoUI</a></strong><br>
+从设备参考图到可交互的 Web 组件与源码。<br><sub>AI × Interface prototyping</sub>
+</td>
+<td width="50%">
+<a href="https://kemakiko9566-design.github.io/deerdeerGo/"><img src="https://raw.githubusercontent.com/kemakiko9566-design/deerdeerGo/main/source/references/lobby-screen.webp" width="420" alt="deerdeerGo 角色选择大厅"></a>
+<br><strong><a href="https://github.com/kemakiko9566-design/deerdeerGo">deerdeerGo</a></strong><br>
+一个关于早餐、朋友和跑酷的交互实验。<br><sub>Creative coding × Interactive storytelling</sub>
+</td>
+</tr>
+</table>
 
-- 🎓 2024–2028，信息科学与技术相关方向
-- 📷 摄影、设计、AI 视频
-- 🛠 ChatGPT / Codex / Python / Rhino / KeyShot / KiCad
-- 🌏 2027 年夏天计划赴美参加 Summer Work Travel，期待在真实世界里再学一课
+| Project | Exploration |
+| --- | --- |
+| **[Elsewhere](https://github.com/kemakiko9566-design/elsewhere)** | 拆解视觉机制，研究动效、着色器与设计系统，并将它们变成可运行的实验。 |
+| **[MineMuse](https://github.com/kemakiko9566-design/Minemuse)** | 研究如何把个人审美转化为可复用的视觉知识与设计参数。 |
+| **[BatchFrame](https://github.com/kemakiko9566-design/BatchFrame)** | 从摄影作品的发布与印相流程出发，探索简单的本地批量排版工具。 |
+| **[CutLedger](https://github.com/kemakiko9566-design/cutledger)** | 为独立创作者设计可追溯的短视频研究、分镜与交付工作流。 |
 
-如果你也在做 AI 产品、视觉设计，或者只是喜欢摄影，欢迎来聊。
+## Other experiments
+
+[Ambient](https://github.com/kemakiko9566-design/Ambient) · [AirDeck](https://github.com/kemakiko9566-design/airdeck) · [Ripple Earth](https://github.com/kemakiko9566-design/Ripple-Earth) · [WeSVG Studio](https://github.com/kemakiko9566-design/WeSVG)
+
+[浏览全部公开项目 →](PROJECTS.md)
+
+## Outside the screen
+
+摄影、阅读、声音，以及生活中那些值得记录的细节。
+
+[Photography Portfolio](https://kemakiko9566-design.github.io/photography-portfolio/) · [GitHub repositories](https://github.com/kemakiko9566-design?tab=repositories)
