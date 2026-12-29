@@ -44,4 +44,4 @@ I build tools and experimental interfaces at the intersection of AI, product des
 
 摄影、阅读、声音，以及生活中那些值得记录的细节。
 
-[Photography Portfolio](https://kemakiko9566-design.github.io/photography-portfolio/) · [GitHub repositories](https://github.com/kemakiko9566-design?tab=repositories)
+[**A Field of Thought · 思想原野**](https://a-field-of-thought-archive.agbr9566.chatgpt.site) · [Photography Portfolio](https://kemakiko9566-design.github.io/photography-portfolio/) · [GitHub repositories](https://github.com/kemakiko9566-design?tab=repositories)
