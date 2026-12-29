@@ -31,6 +31,12 @@
 | [Lunar Christmas](https://github.com/kemakiko9566-design/11e-lunar-christmas-pages) | 月球主题单文件交互短篇 | 发布成品 |
 | [603 Fight](https://github.com/kemakiko9566-design/603-fight) | 像素风格格斗构想 | 概念 |
 
+## Humanities · 思想与人文
+
+| 项目 | 用途 | 状态 |
+| --- | --- | --- |
+| [A Field of Thought · 思想原野](https://a-field-of-thought-archive.agbr9566.chatgpt.site) | 阅读、思想图谱、艺术与人文档案 | 公开网站 |
+
 ## Visual work · 视觉、摄影与分享
 
 | 项目 | 用途 | 状态 |
@@ -42,4 +48,4 @@
 
 ---
 
-项目具体功能、配置与已知限制以各自 README 和源码为准。此索引只包含公开仓库。
+项目具体功能、配置与已知限制以各自 README 和源码为准。此索引包含公开仓库及公开作品网站。
