@@ -14,13 +14,13 @@ I build tools and experimental interfaces at the intersection of AI, product des
 
 <table>
 <tr>
-<td width="50%">
-<a href="https://github.com/kemakiko9566-design/IsoUI"><img src="https://raw.githubusercontent.com/kemakiko9566-design/IsoUI/main/docs/evidence/generator/tool-desktop.jpg" width="420" alt="IsoUI 参考图与组件生成界面"></a>
+<td width="73%" valign="top">
+<a href="https://github.com/kemakiko9566-design/IsoUI"><img src="https://raw.githubusercontent.com/kemakiko9566-design/IsoUI/main/docs/evidence/generator/tool-desktop.jpg" width="600" alt="IsoUI 参考图与组件生成界面"></a>
 <br><strong><a href="https://github.com/kemakiko9566-design/IsoUI">IsoUI</a></strong><br>
 从设备参考图到可交互的 Web 组件与源码。<br><sub>AI × Interface prototyping</sub>
 </td>
-<td width="50%">
-<a href="https://kemakiko9566-design.github.io/deerdeerGo/"><img src="https://raw.githubusercontent.com/kemakiko9566-design/deerdeerGo/main/source/references/lobby-screen.webp" width="420" alt="deerdeerGo 角色选择大厅"></a>
+<td width="27%" valign="top">
+<a href="https://kemakiko9566-design.github.io/deerdeerGo/"><img src="https://raw.githubusercontent.com/kemakiko9566-design/deerdeerGo/main/source/references/lobby-screen.webp" width="220" alt="deerdeerGo 角色选择大厅"></a>
 <br><strong><a href="https://github.com/kemakiko9566-design/deerdeerGo">deerdeerGo</a></strong><br>
 一个关于早餐、朋友和跑酷的交互实验。<br><sub>Creative coding × Interactive storytelling</sub>
 </td>
